@@ -1,9 +1,204 @@
-<!doctype html>
-<html lang="en">
+<!DOCTYPE html>
+<html lang="es">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>nubuwaie.github.io</title>
+  <meta name="theme-color" content="#10131c">
+  <meta name="description" content="Nubuwaie Studio: diseño y desarrollo de experiencias digitales.">
+  <title>Nubuwaie Studio — Ideas digitales, hechas realidad</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #10131c;
+      color: #f6f7fb;
+      font-synthesis: none;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      min-width: 320px;
+      min-height: 100vh;
+      margin: 0;
+      background:
+        radial-gradient(ellipse at 78% 16%, rgb(88 92 190 / 24%), transparent 37rem),
+        radial-gradient(ellipse at 8% 82%, rgb(26 150 145 / 14%), transparent 34rem),
+        #10131c;
+    }
+
+    a { color: inherit; }
+
+    .page-shell {
+      display: flex;
+      min-height: 100vh;
+      flex-direction: column;
+      width: min(100% - 48px, 1120px);
+      margin-inline: auto;
+    }
+
+    .site-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 88px;
+      border-bottom: 1px solid rgb(255 255 255 / 12%);
+    }
+
+    .wordmark {
+      color: #fff;
+      font-size: 0.95rem;
+      font-weight: 750;
+      letter-spacing: 0.12em;
+      text-decoration: none;
+    }
+
+    .header-label, .eyebrow {
+      color: #b8c0d5;
+      font-size: 0.75rem;
+      font-weight: 650;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    main {
+      display: flex;
+      flex: 1;
+      align-items: center;
+      padding-block: 88px;
+    }
+
+    .hero { max-width: 800px; }
+
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin: 0 0 24px;
+      color: #b7c5ff;
+    }
+
+    .eyebrow::before {
+      width: 28px;
+      height: 1px;
+      background: #9caeff;
+      content: "";
+    }
+
+    h1 {
+      max-width: 760px;
+      margin: 0;
+      font-size: clamp(3rem, 8vw, 6.5rem);
+      font-weight: 680;
+      letter-spacing: -0.065em;
+      line-height: 0.99;
+    }
+
+    h1 span {
+      color: #aebcff;
+    }
+
+    .intro {
+      max-width: 590px;
+      margin: 28px 0 0;
+      color: #c7ccda;
+      font-size: clamp(1.05rem, 2vw, 1.2rem);
+      line-height: 1.75;
+    }
+
+    .contact-link {
+      display: inline-flex;
+      min-height: 52px;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      margin-top: 36px;
+      padding: 0 22px;
+      border: 1px solid #c1cbff;
+      border-radius: 6px;
+      background: #c1cbff;
+      color: #15182a;
+      font-size: 0.95rem;
+      font-weight: 700;
+      text-decoration: none;
+      transition: background-color 160ms ease, border-color 160ms ease, transform 160ms ease;
+    }
+
+    .contact-link:hover {
+      transform: translateY(-2px);
+      border-color: #e0e5ff;
+      background: #e0e5ff;
+    }
+
+    .contact-link:focus-visible, .wordmark:focus-visible {
+      outline: 3px solid #fff;
+      outline-offset: 4px;
+    }
+
+    .contact-link svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .site-footer {
+      display: flex;
+      min-height: 76px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      border-top: 1px solid rgb(255 255 255 / 12%);
+      color: #b8c0d5;
+      font-size: 0.85rem;
+    }
+
+    .site-footer a {
+      text-decoration-color: #77819a;
+      text-underline-offset: 4px;
+    }
+
+    .site-footer a:hover { color: #fff; }
+
+    @media (max-width: 600px) {
+      .page-shell { width: min(100% - 36px, 1120px); }
+      .site-header { min-height: 72px; }
+      main { padding-block: 72px; }
+      .header-label { font-size: 0.65rem; }
+      .site-footer { align-items: flex-start; flex-direction: column; justify-content: center; padding-block: 20px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
+    }
+  </style>
 </head>
-<body></body>
+<body>
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="wordmark" href="#inicio" aria-label="Nubuwaie Studio, inicio">NUBUWAIE</a>
+      <span class="header-label">Estudio digital</span>
+    </header>
+
+    <main id="inicio">
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="eyebrow">Diseño · Tecnología · Ideas</p>
+        <h1 id="hero-title">Ideas digitales,<br><span>hechas realidad.</span></h1>
+        <p class="intro">En Nubuwaie Studio convertimos buenas ideas en experiencias digitales claras, útiles y cuidadas hasta el último detalle.</p>
+        <a class="contact-link" href="mailto:auracraftstudioalpha@gmail.com">
+          Hablemos de tu proyecto
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M5 12h14m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+        </a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Nubuwaie Studio</span>
+      <a href="mailto:auracraftstudioalpha@gmail.com">auracraftstudioalpha@gmail.com</a>
+    </footer>
+  </div>
+</body>
 </html>
